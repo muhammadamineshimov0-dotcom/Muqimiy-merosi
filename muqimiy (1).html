@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MUQIMIY — Muhammad Aminxo‘ja Muqimiy hayoti, ijodi, she’rlari, hajviyoti va adabiy merosiga bag‘ishlangan elektron platforma.">
+<title>MUQIMIY — Adabiy meros</title>
+<style>
+:root{--bg:#090a0b;--panel:#121416;--panel2:#191b1d;--gold:#c9a96e;--gold2:#ead5a5;--muted:#a7a39a;--line:#34302a;--white:#f4f0e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Georgia,"Times New Roman",serif;line-height:1.7}a{color:var(--gold2);text-decoration:none}a:hover{color:white}.wrap{max-width:1160px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:rgba(9,10,11,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-size:25px;letter-spacing:5px;color:var(--gold2);font-weight:bold}.navlinks{display:flex;gap:20px;align-items:center;font:12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase}.navlinks a{color:#ded8cc}.tools{display:flex;gap:8px;align-items:center}.lang,button{background:#171819;border:1px solid #5c4d35;color:var(--gold2);padding:9px 12px;border-radius:3px;cursor:pointer}
+.hero{min-height:610px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px;padding:70px 0;background:radial-gradient(ellipse at 75% 40%,#302719 0,transparent 45%)}
+.kicker{color:var(--gold);font:12px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase}.hero h1{font-size:clamp(48px,8vw,92px);line-height:.98;letter-spacing:3px;margin:20px 0;color:var(--gold2);font-weight:500}.hero p{font-size:20px;color:#d0c8ba;max-width:650px}.hero .sub{font:12px Arial,sans-serif;letter-spacing:2px;color:var(--muted);text-transform:uppercase}.seal{border:1px solid #80683f;border-radius:50%;width:min(330px,70vw);aspect-ratio:1;display:grid;place-items:center;margin:auto;box-shadow:0 0 80px #8c6c3020,inset 0 0 45px #8c6c3015;position:relative}.seal:before{content:"";position:absolute;inset:15px;border:1px solid #80683f;border-radius:50%}.seal span{font-size:110px;color:var(--gold);font-weight:bold}.cta{display:inline-block;border:1px solid var(--gold);padding:13px 22px;margin-top:18px;color:var(--gold2);font:12px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+section{padding:76px 0;border-top:1px solid var(--line)}.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.section-title{font-size:clamp(32px,5vw,48px);font-weight:400;color:var(--gold2);margin:8px 0 22px}.lead{font-size:19px;color:#d5cfc3;max-width:850px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#17191a,#0f1011);border:1px solid var(--line);padding:24px;border-radius:4px}.card h3{color:var(--gold2);font-size:22px;font-weight:400;margin:0 0 8px}.card p{color:#c4beb2;margin:0}.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}.fact{padding:18px;border-top:1px solid var(--gold);background:#111314}.fact strong{display:block;color:var(--gold2);font-size:25px}.fact span{font:11px Arial,sans-serif;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+.timeline{border-left:1px solid #80683f;margin:30px 0 0 8px;padding-left:25px}.event{position:relative;margin:0 0 25px}.event:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--gold);left:-30px;top:10px}.event b{color:var(--gold2);font-size:19px}.event p{margin:4px 0;color:#c9c2b6}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.toolbar input,.toolbar select{background:#141617;color:white;border:1px solid #514633;padding:12px;border-radius:3px;min-width:190px}.works{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.work{background:#131516;border:1px solid var(--line);padding:19px}.work h3{margin:0;color:var(--gold2);font-size:21px;font-weight:400}.tag{display:inline-block;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;margin:4px 0 8px}.work p{margin:0;color:#c9c3b8}.note{border-left:3px solid var(--gold);padding:15px 20px;background:#141515;color:#cfc8bc;margin:25px 0}
+.poem{background:linear-gradient(135deg,#191713,#0d0e0f);border:1px solid #695638;padding:30px;text-align:center;margin:25px 0}.poem p{font-size:22px;color:var(--gold2);font-style:italic}.poem small{color:var(--muted);font:11px Arial,sans-serif}
+details{background:#141617;border:1px solid var(--line);padding:17px;margin:10px 0}summary{cursor:pointer;color:var(--gold2);font-size:19px}details p{color:#c9c3b8}
+footer{padding:45px 0;background:#070808;border-top:1px solid var(--line);text-align:center;color:var(--muted)}footer .creator{color:var(--gold2);font-size:17px;letter-spacing:1px;margin:8px}
+[ data-lang="ru"],[data-lang="en"]{display:none}
+body.ru [data-lang="uz"],body.en [data-lang="uz"]{display:none}
+body.ru [data-lang="ru"],body.en [data-lang="en"]{display:revert}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;text-align:center;padding:55px 0}.hero p{margin:auto}.seal{width:220px}.grid{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr}.works{grid-template-columns:1fr}}
+@media(max-width:480px){.wrap{padding:0 16px}.grid{grid-template-columns:1fr}.brand{font-size:20px}.hero h1{font-size:52px}.section-title{font-size:34px}.hero{min-height:auto}.seal{width:180px}.seal span{font-size:75px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top">MUQIMIY</a>
+<nav class="navlinks"><a href="#hayoti">Hayoti</a><a href="#ijodi">Ijodi</a><a href="#asarlar">Asarlar</a><a href="#meros">Meros</a><a href="#manbalar">Manbalar</a></nav>
+<div class="tools"><select class="lang" id="language" aria-label="Til"><option value="uz">UZ</option><option value="ru">RU</option><option value="en">EN</option></select></div>
+</div></header>
+<main id="top" class="wrap">
+<div class="hero">
+<div>
+<div class="kicker" data-lang="uz">XIX asr o‘zbek adabiyoti durdonasi</div><div class="kicker" data-lang="ru">Жемчужина узбекской литературы XIX века</div><div class="kicker" data-lang="en">A jewel of 19th-century Uzbek literature</div>
+<h1>MUQIMIY</h1>
+<p data-lang="uz">So‘z qudrati, xalq dardi va nozik hajv mujassam bo‘lgan ijodiy merosga sayohat.</p>
+<p data-lang="ru">Путешествие в литературное наследие, в котором соединены сила слова, народная боль и тонкая сатира.</p>
+<p data-lang="en">Explore a literary legacy shaped by the power of words, the people's experience and sharp satire.</p>
+<div class="sub">Muhammad Aminxo‘ja Mirzaxo‘ja o‘g‘li · 1850–1903</div><a class="cta" href="#hayoti" data-lang="uz">Merosni kashf etish</a><a class="cta" href="#hayoti" data-lang="ru">Открыть наследие</a><a class="cta" href="#hayoti" data-lang="en">Explore the legacy</a>
+</div>
+<div class="seal" aria-label="Muqimiy ramzi"><span>م</span></div>
+</div>
+
+<section id="hayoti">
+<div class="eyebrow" data-lang="uz">01 / Tarjimai hol</div><div class="eyebrow" data-lang="ru">01 / Биография</div><div class="eyebrow" data-lang="en">01 / Biography</div>
+<h2 class="section-title" data-lang="uz">Shoirning hayot yo‘li</h2><h2 class="section-title" data-lang="ru">Жизненный путь поэта</h2><h2 class="section-title" data-lang="en">The poet's life</h2>
+<p class="lead" data-lang="uz">Muqimiy — Muhammad Aminxo‘ja Mirzaxo‘ja o‘g‘lining adabiy taxallusi. U Qo‘qonning Begvachcha mahallasida tug‘ilgan. O‘zbek demokratik adabiyoti shakllanishida muhim o‘rin tutgan shoir lirikasi va hajviy asarlari bilan tanilgan.</p>
+<p class="lead" data-lang="ru">Мукими — литературный псевдоним Мухаммада Аминходжи Мирзахodжа угли. Он родился в Коканде, в махалле Бегвачча. Поэт занимает важное место в развитии узбекской демократической литературы.</p>
+<p class="lead" data-lang="en">Muqimiy was the pen name of Muhammad Aminxo‘ja Mirzaxo‘ja o‘g‘li. Born in the Begvachcha neighbourhood of Kokand, he became an important figure in the development of Uzbek democratic literature.</p>
+<div class="facts">
+<div class="fact"><strong>1850</strong><span>Tavallud yili</span></div><div class="fact"><strong>Qo‘qon</strong><span>Tug‘ilgan joyi</span></div><div class="fact"><strong>25.05.1903</strong><span>Vafot etgan sana</span></div><div class="fact"><strong>1907</strong><span>Ilk devon nashri</span></div>
+</div>
+<div class="timeline">
+<div class="event"><b>1850 — Tavallud</b><p>Qo‘qonning Begvachcha mahallasida, Mirzaxo‘ja va Oyshabibi oilasida dunyoga kelgan.</p></div>
+<div class="event"><b>Bolalik va ta’lim</b><p>Mahalla maktabida savod chiqargan, keyinchalik Qo‘qon madrasasida tahsil olgan.</p></div>
+<div class="event"><b>1870-yillar — Buxoro</b><p>Buxorodagi madrasalardan birida o‘qishni davom ettirib, fors tili va mumtoz she’riyat an’analarini o‘rgangan.</p></div>
+<div class="event"><b>1876 — Qo‘qonga qaytish</b><p>Ona shahriga qaytib, yer o‘lchash mahkamasida mirza bo‘lib ishlagan. Bu tajriba amaldorlar faoliyatini yaqindan kuzatishiga imkon bergan.</p></div>
+<div class="event"><b>1870-yillar oxiri — Oqjar</b><p>Sirdaryodagi Oqjar paromida pattachi bo‘lib ishlagan, xalq hayotini yaqindan ko‘rgan.</p></div>
+<div class="event"><b>1885-yil atrofi</b><p>Moddiy qiyinchiliklar sabab Hazrat madrasasidagi hujraga ko‘chib o‘tgan; xattotlik va qo‘lyozma ko‘chirish bilan ham shug‘ullangan.</p></div>
+<div class="event"><b>1887–1888 va 1892 — Toshkent safarlari</b><p>Toshkentning madaniy hayoti bilan tanishgan. 1892-yilda gazeta muharriri N. P. Ostroumov bilan uchrashgan.</p></div>
+<div class="event"><b>1891 — Ilk matbuot nashri</b><p>She’rlari «Turkiston viloyatining gazeti» sahifalarida chop etilgan.</p></div>
+<div class="event"><b>25-may 1903 — Vafot</b><p>Qo‘qonda vafot etgan. Uning adabiy merosi keyingi avlodlar tomonidan to‘planib, nashr etilgan.</p></div>
+</div>
+</section>
+
+<section id="ijodi">
+<div class="eyebrow">02 / IJODIY OLAM</div><h2 class="section-title">Ijodining asosiy yo‘nalishlari</h2>
+<p class="lead">Muqimiy ijodida lirika, ijtimoiy tanqid, yumor va sayohat taassurotlari o‘zaro uyg‘unlashadi. U mumtoz adabiyot an’analarini davom ettirib, xalqona va ravon ifoda uslubini rivojlantirdi.</p>
+<div class="grid">
+<div class="card"><h3>Lirik she’riyat</h3><p>G‘azal, murabba’, muxammas va taxmislar. Muhabbat, vafo, do‘stlik, insoniy kechinmalar va hayot go‘zalligi kuylanadi.</p></div>
+<div class="card"><h3>Satira</h3><p>Amaldorlarning o‘zboshimchaligi, tovlamachilik, boylarning ochko‘zligi va jamiyatdagi adolatsizliklar fosh etiladi.</p></div>
+<div class="card"><h3>Yumor</h3><p>Kundalik turmushdagi kulgili va noqulay holatlar, ot-arava, loy, pashsha va bezgak kabi mavzular hajviy ruhda tasvirlanadi.</p></div>
+<div class="card"><h3>Sayohatnoma</h3><p>Safar taassurotlari orqali qishloq va shaharlar hayoti, xalq turmushi hamda ijtimoiy muammolar yoritiladi.</p></div>
+<div class="card"><h3>Maktublar</h3><p>Muqimiyning she’riy va nasriy maktublari epistolyar adabiyotning qimmatli namunalari sifatida saqlangan.</p></div>
+<div class="card"><h3>Adabiy ta’sirlar</h3><p>Navoiy, Jomiy, Nizomiy va Fuzuliy an’analaridan bahramand bo‘lgan; Jomiyni ustoz deb bilgan.</p></div>
+</div>
+<div class="poem"><p>Muqimiy she’riyatida xalqona ohang, ravon til va hayotiy kuzatuvlar muhim o‘rin egallaydi.</p><small>IJODIY MEROSIGA QISQA TAVSIF</small></div>
+</section>
+
+<section id="asarlar">
+<div class="eyebrow">03 / ASARLAR KATALOGI</div><h2 class="section-title">Muqimiy asarlari</h2>
+<p class="lead">Quyidagi katalogda manbalarda qayd etilgan mashhur asarlar, she’riy tur va to‘plamlar jamlangan. Muqimiy merosining barcha qo‘lyozma nusxalari va matn variantlari bir xil darajada saqlanmagan; shu sabab ro‘yxatni mutlaq to‘liq bibliografiya deb emas, manbalarda tasdiqlangan asosiy katalog deb qabul qilish lozim.</p>
+<div class="toolbar"><input id="search" type="search" placeholder="Asar nomidan qidiring…"><select id="filter"><option value="all">Barcha yo‘nalishlar</option><option value="satira">Satira</option><option value="yumor">Yumor</option><option value="lirika">Lirika</option><option value="sayohat">Sayohatnoma</option><option value="maktub">Maktublar</option><option value="nashr">Nashrlar</option></select></div>
+<div class="works" id="workList">
+<div class="work" data-type="satira"><h3>Tanobchilar</h3><span class="tag">Satira</span><p>Yer o‘lchash va soliq yig‘ish bilan bog‘liq adolatsizlik, amaldorlarning tovlamachiligi va zulmini hajv ostiga oluvchi mashhur asar.</p></div>
+<div class="work" data-type="satira"><h3>Saylov</h3><span class="tag">Ijtimoiy satira</span><p>Jamiyatdagi saylov va boshqaruv munosabatlari, manfaatparastlik va ijtimoiy illatlarni tanqidiy yoritadi.</p></div>
+<div class="work" data-type="satira"><h3>Dar mazammati zamona</h3><span class="tag">Satira</span><p>Zamonadagi salbiy holatlar va axloqiy-ijtimoiy muammolarga tanqidiy munosabat ifodalangan.</p></div>
+<div class="work" data-type="satira"><h3>Moskovchi boy ta’rifida</h3><span class="tag">Satira</span><p>Boylik, manfaat va ijtimoiy xulq bilan bog‘liq obrazlar hajviy nigohda tasvirlanadi.</p></div>
+<div class="work" data-type="satira"><h3>Voqeai Viktor</h3><span class="tag">Satira</span><p>Muqimiy hajviyotida uchraydigan ijtimoiy tiplar va davr muammolarini ochib beruvchi asarlardan.</p></div>
+<div class="work" data-type="satira"><h3>Hajvi Viktor boy</h3><span class="tag">Satira</span><p>Mahalliy boylar va ularning xatti-harakatlariga qaratilgan hajviy asar.</p></div>
+<div class="work" data-type="satira"><h3>To‘y</h3><span class="tag">Satira</span><p>Jamiyatdagi ayrim urf-odatlar va ijtimoiy munosabatlarga hajviy munosabat.</p></div>
+<div class="work" data-type="satira"><h3>Hajvi xalifai Mingtepa</h3><span class="tag">Satira</span><p>Dukchi eshon bilan bog‘liq tarixiy-siyosiy muhitda yozilgan hajviy asar.</p></div>
+<div class="work" data-type="yumor"><h3>Devonamen</h3><span class="tag">Yumor</span><p>Muqimiyning kundalik hayotdagi kulgili va g‘alati holatlarga bag‘ishlangan hajviy she’rlaridan.</p></div>
+<div class="work" data-type="yumor"><h3>Ko‘samen</h3><span class="tag">Yumor</span><p>Turmushdagi nuqson va kulgili vaziyatlarni yumor orqali ko‘rsatadi.</p></div>
+<div class="work" data-type="yumor"><h3>Hayron qildi loy</h3><span class="tag">Yumor</span><p>Loy va kundalik turmushdagi noqulayliklar tasviri orqali kulgi uyg‘otadi.</p></div>
+<div class="work" data-type="yumor"><h3>Pashshalar</h3><span class="tag">Yumor</span><p>Pashsha mavzusidagi hajviy she’r; oddiy hayotiy hodisa badiiy kulgi vositasiga aylantiriladi.</p></div>
+<div class="work" data-type="yumor"><h3>Shikoyati bezak</h3><span class="tag">Yumor</span><p>Bezgak kasalligi va uning kundalik hayotga ta’siri hajviy tarzda ifodalanadi.</p></div>
+<div class="work" data-type="yumor"><h3>Ta’rifi pech</h3><span class="tag">Yumor</span><p>Maishiy predmet va turmush manzarasi asosidagi yumoristik she’r.</p></div>
+<div class="work" data-type="yumor"><h3>Aroba qursin</h3><span class="tag">Yumor</span><p>Arava va yo‘l yurish bilan bog‘liq qiyinchiliklar kulgili tasvirlanadi.</p></div>
+<div class="work" data-type="yumor"><h3>Loy</h3><span class="tag">Yumor</span><p>Oddiy turmushdagi holatni hajviy kuzatuv orqali yorituvchi she’r.</p></div>
+<div class="work" data-type="lirika"><h3>Oshiq bo‘libman</h3><span class="tag">G‘azal / lirika</span><p>Muhabbat va oshiq qalb kechinmalariga bag‘ishlangan lirik asarlardan biri.</p></div>
+<div class="work" data-type="lirika"><h3>Ayrilmasun</h3><span class="tag">Lirika</span><p>Vafo, muhabbat va ayriliq tuyg‘ulari aks etgan mashhur she’rlardan.</p></div>
+<div class="work" data-type="lirika"><h3>O‘zim har joydaman</h3><span class="tag">Lirika</span><p>Muqimiy lirikasida tanilgan she’riy namunalar qatorida qayd etiladi.</p></div>
+<div class="work" data-type="lirika"><h3>Aqlu hush uchdi boshimdin</h3><span class="tag">Lirika</span><p>Oshiqona kechinma va ruhiy hayajon ifodalangan she’riy namuna.</p></div>
+<div class="work" data-type="lirika"><h3>Kim desun</h3><span class="tag">Lirika</span><p>Muqimiy she’rlari orasida manbalarda tilga olinadigan lirik asar.</p></div>
+<div class="work" data-type="lirika"><h3>Toleim</h3><span class="tag">Lirika</span><p>Inson taqdiri va ko‘ngil holatlari bilan bog‘liq lirik she’r.</p></div>
+<div class="work" data-type="lirika"><h3>Navbahor</h3><span class="tag">Lirika</span><p>Bahor va hayot go‘zalligini madh etuvchi she’riy namuna sifatida o‘quv manbalarida qayd etiladi.</p></div>
+<div class="work" data-type="lirika"><h3>Taxmislar</h3><span class="tag">Mumtoz janr</span><p>Navoiy, Jomiy, Fuzuliy va zamondosh shoirlar g‘azallariga bog‘langan taxmislar.</p></div>
+<div class="work" data-type="sayohat"><h3>Sayohatnoma</h3><span class="tag">4 qismli she’riy turkum</span><p>Qo‘qon va Farg‘ona vodiysi bo‘ylab safarlar taassurotlari. Xalq turmushi, qishloqlar ahvoli va yo‘l manzaralari realistik tasvirlangan.</p></div>
+<div class="work" data-type="sayohat"><h3>Qo‘qondan Shohimardongacha</h3><span class="tag">Sayohatnoma qismi</span><p>Sayohatnoma tarkibida nomi keltiriladigan yo‘nalishlardan biri.</p></div>
+<div class="work" data-type="sayohat"><h3>Qo‘qondan Farg‘onagacha</h3><span class="tag">Sayohatnoma qismi</span><p>Sayohat taassurotlari bilan bog‘liq qism nomi.</p></div>
+<div class="work" data-type="sayohat"><h3>Qo‘qondan Isfaragacha</h3><span class="tag">Sayohatnoma qismi</span><p>Sayohatnoma bilan bog‘liq yo‘nalishlardan biri; nashrlarda nomlanish va tartib farqlanishi mumkin.</p></div>
+<div class="work" data-type="maktub"><h3>She’riy maktublar</h3><span class="tag">Epistolyar meros</span><p>Taxminan 10 ta she’riy maktub saqlanganligi qayd etiladi.</p></div>
+<div class="work" data-type="maktub"><h3>Nasriy maktublar</h3><span class="tag">Epistolyar meros</span><p>Taxminan 20 ga yaqin nasriy maktub saqlangan. Ular shoirning hayoti va adabiy aloqalarini o‘rganishda muhim.</p></div>
+<div class="work" data-type="nashr"><h3>Devoni Muqimiy</h3><span class="tag">Ilk bosma to‘plam · 1907</span><p>Muqimiy she’rlarining ilk to‘plami N. Ostroumov tomonidan nashr ettirilgan.</p></div>
+<div class="work" data-type="nashr"><h3>Devoni Muqimiy maa hajviyot</h3><span class="tag">To‘plam · 1910, 1912</span><p>She’rlar va hajviyot namunalarini jamlagan nashr nomi.</p></div>
+<div class="work" data-type="nashr"><h3>Asarlar to‘plami</h3><span class="tag">Ikki jild · 1960–1961</span><p>Muqimiy merosining keyingi davrdagi muhim nashrlaridan biri.</p></div>
+<div class="work" data-type="nashr"><h3>Asarlar</h3><span class="tag">Nashr · 1974</span><p>Muqimiy ijodini o‘rganuvchilar murojaat qiladigan to‘plam nashri.</p></div>
+</div>
+<div class="note">Eslatma: ayrim asar nomlari turli manbalarda imlo yoki nomlanish jihatidan farq qilishi mumkin. Ilmiy ish yoki iqtibos uchun nashr qilingan tanqidiy matn va akademik manbaga murojaat qilish tavsiya etiladi.</div>
+</section>
+
+<section id="meros">
+<div class="eyebrow">04 / ADABIY MEROS</div><h2 class="section-title">Muqimiy merosining ahamiyati</h2>
+<div class="grid">
+<div class="card"><h3>Xalqchillik</h3><p>Shoir xalqning kundalik hayoti, dardi va orzu-umidlarini sodda, ravon va ta’sirchan tilda ifodaladi.</p></div>
+<div class="card"><h3>Tanqidiy nigoh</h3><p>Satira orqali amaldorlar zulmi, ochko‘zlik, riyokorlik va adolatsizlikni fosh etdi.</p></div>
+<div class="card"><h3>Adabiy yangilik</h3><p>«Sayohatnoma» o‘zbek adabiyotida yo‘l ocherki an’anasi rivojiga muhim hissa qo‘shdi.</p></div>
+</div>
+<h3 style="color:var(--gold2);font-size:25px;font-weight:400;margin-top:35px">Xotirasi</h3>
+<p class="lead">Qo‘qonda Muqimiy uy-muzeyi tashkil etilgan. Uning nomi ko‘cha, shaharcha va O‘zbek davlat musiqali drama teatri nomida abadiylashtirilgan. Shoir hayoti va ijodiga bag‘ishlab keyingi davr adiblari ham asarlar yaratgan.</p>
+<details><summary>Muqimiy haqida yozilgan asarlar</summary><p>Sobir Abdullaning «Mavlono Muqimiy» romani va «Muqimiy» dramasi shoir siymosiga bag‘ishlangan. 2021-yilda «O‘zbekfilm» tomonidan «Muqimiy» nomli badiiy film suratga olingani haqida manbalarda ma’lumot beriladi.</p></details>
+<details><summary>Muqimiy ijodini o‘rgangan tadqiqotchilar</summary><p>Muqimiy merosini G‘afur G‘ulom, Oybek, Hodi Zarif, H. Yoqubov, H. Razzoqov, G‘. Karimov, A. Hayitmetov va boshqa adabiyotshunoslar o‘rgangan.</p></details>
+</section>
+
+<section id="manbalar">
+<div class="eyebrow">05 / FOYDALANILGAN MANBALAR</div><h2 class="section-title">Ilmiy va ma’lumot manbalari</h2>
+<p class="lead">Saytdagi biografik ma’lumotlar va asarlar katalogini tayyorlashda quyidagi ochiq manbalardan foydalanildi. Ayrim tafsilotlar manbalar orasida farq qilishi mumkin.</p>
+<div class="card">
+<p><a href="https://shaxs.uz/uz/persons/muqimiy" target="_blank" rel="noopener">Shaxs.uz — Muqimiy biografiyasi</a></p>
+<p><a href="https://ziyosfera.uz/ziyo/Muqimiy?variant=uz-latn" target="_blank" rel="noopener">Ziyosfera — Muqimiy: hayoti, ijodi va nashrlari</a></p>
+<p><a href="https://api.ziyonet.uz/uploads/books/761935/5b0bcc58588fe.pdf" target="_blank" rel="noopener">ZiyoNET — «Muqimiyning hayoti va ijodi» ma’ruza matni</a></p>
+<p><a href="https://uzpedia.uz/pedia/muqimiy_1" target="_blank" rel="noopener">UzPedia — Muqimiy va hajviyoti</a></p>
+<p><a href="https://qomus.info/oz/encyclopedia/m/muqimiy/" target="_blank" rel="noopener">Qomus.info — Muqimiy</a></p>
+</div>
+</section>
+</main>
+<footer><div class="wrap">
+<div class="brand">MUQIMIY</div>
+<div class="creator">Saytni Ismigul Nasimova yaratgan</div>
+<p>O‘zbek adabiy merosini o‘rganish va targ‘ib etishga bag‘ishlangan elektron loyiha.</p>
+<small>© MUQIMIY · Elektron adabiy platforma</small>
+</div></footer>
+<script>
+const language=document.getElementById('language');
+language.addEventListener('change',()=>{document.body.classList.remove('ru','en');if(language.value!=='uz')document.body.classList.add(language.value);document.documentElement.lang=language.value;});
+const search=document.getElementById('search'),filter=document.getElementById('filter');
+function filterWorks(){const q=search.value.toLowerCase().trim(),type=filter.value;document.querySelectorAll('.work').forEach(el=>{const okText=el.innerText.toLowerCase().includes(q);const okType=type==='all'||el.dataset.type===type;el.style.display=okText&&okType?'block':'none';});}
+search.addEventListener('input',filterWorks);filter.addEventListener('change',filterWorks);
+</script>
+</body></html>
