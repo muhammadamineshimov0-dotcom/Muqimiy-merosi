@@ -1,1 +1,0 @@
-# Muqimiy-merosi
